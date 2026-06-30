@@ -1,10 +1,3 @@
-HEAD
-HEAD
-# huh.exe
-=======
-# huh.exe – The Third Sacred DoSware
-da961cd (Initial commit: huh.exe manifesto + license)
-=======
 
 # huh.exe – The Third Sacred DoSware
 
@@ -29,5 +22,3 @@ No copying, modification, or distribution is allowed without explicit permission
 ## Disclaimer
 This project is experimental and symbolic.  
 It must not be used to harm real systems.
-
-5466b50 (Add README manifesto)
